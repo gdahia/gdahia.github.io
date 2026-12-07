@@ -18,7 +18,7 @@ These interests are meant in a broad sense, and I am open to learning about and 
 - **G. Dahia** <br>
   [Szemerédi's theorem with random differences and arithmetic Kakeya](https://arxiv.org/abs/2610.18859) <br>
   Submitted, 2026 <br>
-  [Lean4 formalisation](https://github.com/gdahia/SzemerediWithRandomDifferences) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-10-22-000029&version=1)
+  [Lean4 formalisation](https://github.com/gdahia/SzemerediWithRandomDifferences) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-10-22-000029&version=1) · [Formal Papers](https://google-deepmind.github.io/formal-papers/#/abs/2610.18859)
 
 - M. Campos, **G. Dahia**, <a style="color:black" href="https://jpmarciano.github.io/">J.P. Marciano</a> <br>
   [Counting sets with given doubling via dimension](https://arxiv.org/abs/2609.05384) <br>
@@ -38,7 +38,8 @@ These interests are meant in a broad sense, and I am open to learning about and 
 
 - L. Aragão, M. Collares, **G. Dahia**, J.P. Marciano <br>
   [The diameter of randomly twisted hypercubes](https://arxiv.org/abs/2306.01728) <br>
-  <a style="color:black" href="https://doi.org/10.1016/j.ejc.2024.104078">*European Journal of Combinatorics*, volume 124, paper no. 104078, 2025</a>
+  <a style="color:black" href="https://doi.org/10.1016/j.ejc.2024.104078">*European Journal of Combinatorics*, volume 124, paper no. 104078, 2025</a> <br>
+  [Formal Papers](https://google-deepmind.github.io/formal-papers/#/abs/2306.01728)
 
 My [arXiv author page](https://arxiv.org/a/dahia_g_1.html) is always up-to-date.
 
