@@ -17,6 +17,11 @@ Lean4 formalisations that I have written (with LLMs) of other people's works.
   <a style="color:black" href="https://doi.org/10.1093/imrn/rnt041">*International Mathematics Research Notices*, volume 2014, issue 12, 2014</a> <br>
   [Lean4 code](https://github.com/gdahia/DensityHalesJewett) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-09-06-000005&version=1) <br>
 
+- T. Tao <br>
+  [A variant of the hypergraph removal lemma](https://arxiv.org/abs/math/0503572) <br>
+  <a style="color:black" href="https://doi.org/10.1016/j.jcta.2005.11.006">*Journal of Combinatorial Theory, Series A*, volume 113, 2006</a> <br>
+  [Lean4 code](https://github.com/gdahia/HypergraphRemovalLemma) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-09-000047&version=1)
+
 - B. Green <br>
   [Counting sets with small sumset, and the clique number of random Cayley graphs](https://arxiv.org/abs/math/0304183) <br>
   *Combinatorica*, volume 25, 2005 <br>
