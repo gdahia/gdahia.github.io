@@ -2,6 +2,11 @@
 
 Lean4 formalisations that I have written (with LLMs) of other people's works.
 
+- M. Campos, X. Cheng <br>
+  [Containers meets Park–Pham](https://arxiv.org/abs/2612.07914) <br>
+  Preprint, 2026 <br>
+  [Lean4 code](https://github.com/gdahia/HypergraphContainers) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-10-000038&version=1)
+
 - S. R. Karingula, S. Lovett <br>
   [An elementary proof of the Komlós conjecture](https://arxiv.org/abs/2609.20979) <br>
   Preprint, 2026 <br>
