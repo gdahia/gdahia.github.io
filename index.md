@@ -17,7 +17,7 @@ These interests are meant in a broad sense, and I am open to learning about and 
 
 - M. Campos, **G. Dahia**, <a style="color:black" href="https://jpmarciano.github.io/">J.P. Marciano</a>, <a style="color:black" href="https://users.ime.usp.br/~mota/">G. O. Mota</a> <br>
   [Size-Ramsey for bounded-degree graphs via containers](https://arxiv.org/abs/2612.15401) <br>
-  Preprint, 2026
+  Submitted, 2026
 
 - **G. Dahia** <br>
   [Szemerédi's theorem with random differences and arithmetic Kakeya](https://arxiv.org/abs/2610.18859) <br>
