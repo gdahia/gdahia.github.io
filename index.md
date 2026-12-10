@@ -15,6 +15,10 @@ These interests are meant in a broad sense, and I am open to learning about and 
 
 ## Research
 
+- M. Campos, **G. Dahia**, J.P. Marciano, G. O. Mota <br>
+  [Size-Ramsey for bounded-degree graphs via containers](https://arxiv.org/abs/2612.15401) <br>
+  Preprint, 2026
+
 - **G. Dahia** <br>
   [Szemerédi's theorem with random differences and arithmetic Kakeya](https://arxiv.org/abs/2610.18859) <br>
   Submitted, 2026 <br>
