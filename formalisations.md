@@ -2,6 +2,11 @@
 
 Lean4 formalisations that I have written (with LLMs) of other people's works.
 
+- P. Balister, B. Bollobás, M. Campos, S. Griffiths, E. Hurley, R. Morris, J. Sahasrabudhe, M. Tiba <br>
+  [Upper bounds for multicolour Ramsey numbers](https://arxiv.org/abs/2410.17197) <br>
+  *Journal of the American Mathematical Society*, volume 39, 2026 <br>
+  [Lean4 code](https://github.com/gdahia/MulticolourRamsey) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-11-000041&version=1)
+
 - M. Campos, X. Cheng <br>
   [Containers meets Park–Pham](https://arxiv.org/abs/2612.07914) <br>
   Preprint, 2026 <br>
