@@ -35,15 +35,15 @@ These interests are meant in a broad sense, and I am open to learning about and 
 
 - <a style="color:black" href="https://aragaolucas.github.io/">L. Aragão</a>, M. Campos, **G. Dahia**, R. Filipe, J.P. Marciano <br>
   [An exponential upper bound for induced Ramsey numbers](https://arxiv.org/abs/2509.22629) <br>
-  Submitted, 2025
+  *J. Amer. Math. Soc.*, to appear
 
 - M. Campos, **G. Dahia**, J.P. Marciano <br>
   [On the independence number of sparser random Cayley graphs](https://arxiv.org/abs/2406.09361) <br>
-  <a style="color:black" href="https://doi.org/10.1112/jlms.70041">*Journal of the London Mathematical Society*, volume 110, issue 6, 2024</a>
+  <a style="color:black" href="https://doi.org/10.1112/jlms.70041">*J. London Math. Soc.*, 110 (2024), e70041</a>
 
 - L. Aragão, M. Collares, **G. Dahia**, J.P. Marciano <br>
   [The diameter of randomly twisted hypercubes](https://arxiv.org/abs/2306.01728) <br>
-  <a style="color:black" href="https://doi.org/10.1016/j.ejc.2024.104078">*European Journal of Combinatorics*, volume 124, paper no. 104078, 2025</a> <br>
+  <a style="color:black" href="https://doi.org/10.1016/j.ejc.2024.104078">*European J. Combin.*, 124 (2025), 104078</a> <br>
   [Formal Papers](https://google-deepmind.github.io/formal-papers/#/abs/2306.01728)
 
 My [arXiv author page](https://arxiv.org/a/dahia_g_1.html) is always up-to-date.
