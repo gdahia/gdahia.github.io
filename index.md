@@ -39,7 +39,8 @@ These interests are meant in a broad sense, and I am open to learning about and 
 
 - M. Campos, **G. Dahia**, J.P. Marciano <br>
   [On the independence number of sparser random Cayley graphs](https://arxiv.org/abs/2406.09361) <br>
-  <a style="color:black" href="https://doi.org/10.1112/jlms.70041">*J. London Math. Soc.*, 110 (2024), e70041</a>
+  <a style="color:black" href="https://doi.org/10.1112/jlms.70041">*J. London Math. Soc.*, 110 (2024), e70041</a> <br>
+  [Lean4 formalisation](https://github.com/gdahia/IndepNumRandomCayleySumGraphs)
 
 - L. Aragão, M. Collares, **G. Dahia**, J.P. Marciano <br>
   [The diameter of randomly twisted hypercubes](https://arxiv.org/abs/2306.01728) <br>
