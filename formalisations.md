@@ -2,16 +2,6 @@
 
 Lean4 formalisations that I have written (with LLMs) of other people's works.
 
-- M. Campos <br>
-  [On the number of sets with a given doubling constant](https://arxiv.org/abs/1811.05793) <br>
-  <a style="color:black" href="https://doi.org/10.1007/s11856-020-1986-z">*Israel Journal of Mathematics*, volume 236, issue 2, 2020</a> <br>
-  [Lean4](https://github.com/gdahia/ContainersForSumsets)
-
-- P. Balister, B. Bollobás, M. Campos, S. Griffiths, E. Hurley, R. Morris, J. Sahasrabudhe, M. Tiba <br>
-  [Upper bounds for multicolour Ramsey numbers](https://arxiv.org/abs/2410.17197) <br>
-  *Journal of the American Mathematical Society*, volume 39, 2026 <br>
-  [Lean4](https://github.com/gdahia/MulticolourRamsey) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-11-000041&version=1)
-
 - M. Campos, X. Cheng <br>
   [Containers meets Park–Pham](https://arxiv.org/abs/2612.07914) <br>
   Preprint, 2026 <br>
@@ -21,6 +11,16 @@ Lean4 formalisations that I have written (with LLMs) of other people's works.
   [An elementary proof of the Komlós conjecture](https://arxiv.org/abs/2609.20979) <br>
   Preprint, 2026 <br>
   [Lean4](https://github.com/gdahia/Komlos) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-09-18-000003&version=1)
+
+- P. Balister, B. Bollobás, M. Campos, S. Griffiths, E. Hurley, R. Morris, J. Sahasrabudhe, M. Tiba <br>
+  [Upper bounds for multicolour Ramsey numbers](https://arxiv.org/abs/2410.17197) <br>
+  *Journal of the American Mathematical Society*, volume 39, 2026 <br>
+  [Lean4](https://github.com/gdahia/MulticolourRamsey) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-11-000041&version=1)
+
+- M. Campos <br>
+  [On the number of sets with a given doubling constant](https://arxiv.org/abs/1811.05793) <br>
+  <a style="color:black" href="https://doi.org/10.1007/s11856-020-1986-z">*Israel Journal of Mathematics*, volume 236, issue 2, 2020</a> <br>
+  [Lean4](https://github.com/gdahia/ContainersForSumsets)
 
 - J. Fox, L. M. Lovász <br>
   [A tight bound for Green's arithmetic triangle removal lemma in vector spaces](https://arxiv.org/abs/1606.01230) <br>
