@@ -18,12 +18,12 @@ These interests are meant in a broad sense, and I am open to learning about and 
 - M. Campos, **G. Dahia**, <a style="color:black" href="https://jpmarciano.github.io/">J.P. Marciano</a>, <a style="color:black" href="https://users.ime.usp.br/~mota/">G. O. Mota</a> <br>
   [Size-Ramsey for bounded-degree graphs via containers](https://arxiv.org/abs/2612.15401) <br>
   Submitted, 2026 <br>
-  [Lean4 formalisation](https://github.com/gdahia/BddDegreeSizeRamseyViaContainers) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-16-000009&version=1)
+  [Lean4](https://github.com/gdahia/BddDegreeSizeRamseyViaContainers) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-16-000009&version=1)
 
 - **G. Dahia** <br>
   [Szemerédi's theorem with random differences and arithmetic Kakeya](https://arxiv.org/abs/2610.18859) <br>
   Submitted, 2026 <br>
-  [Lean4 formalisation](https://github.com/gdahia/SzemerediWithRandomDifferences) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-10-22-000029&version=1) · [Formal Papers (alternative formalisation)](https://google-deepmind.github.io/formal-papers/#/abs/2610.18859)
+  [Lean4](https://github.com/gdahia/SzemerediWithRandomDifferences) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-10-22-000029&version=1) · [Formal Papers (alternative formalisation)](https://google-deepmind.github.io/formal-papers/#/abs/2610.18859)
 
 - M. Campos, **G. Dahia**, J.P. Marciano <br>
   [Counting sets with given doubling via dimension](https://arxiv.org/abs/2609.05384) <br>
@@ -35,12 +35,13 @@ These interests are meant in a broad sense, and I am open to learning about and 
 
 - <a style="color:black" href="https://aragaolucas.github.io/">L. Aragão</a>, M. Campos, **G. Dahia**, R. Filipe, J.P. Marciano <br>
   [An exponential upper bound for induced Ramsey numbers](https://arxiv.org/abs/2509.22629) <br>
-  *J. Amer. Math. Soc.*, to appear
+  *J. Amer. Math. Soc.*, to appear <br>
+  [Lean4](https://github.com/gdahia/InducedRamsey)
 
 - M. Campos, **G. Dahia**, J.P. Marciano <br>
   [On the independence number of sparser random Cayley graphs](https://arxiv.org/abs/2406.09361) <br>
   <a style="color:black" href="https://doi.org/10.1112/jlms.70041">*J. London Math. Soc.*, 110 (2024), e70041</a> <br>
-  [Lean4 formalisation](https://github.com/gdahia/IndepNumRandomCayleySumGraphs) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000012&version=1)
+  [Lean4](https://github.com/gdahia/IndepNumRandomCayleySumGraphs) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000012&version=1)
 
 - L. Aragão, M. Collares, **G. Dahia**, J.P. Marciano <br>
   [The diameter of randomly twisted hypercubes](https://arxiv.org/abs/2306.01728) <br>
