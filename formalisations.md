@@ -2,6 +2,11 @@
 
 Lean4 formalisations that I have written (with LLMs) of other people's works.
 
+- M. Campos <br>
+  [On the number of sets with a given doubling constant](https://arxiv.org/abs/1811.05793) <br>
+  <a style="color:black" href="https://doi.org/10.1007/s11856-020-1986-z">*Israel Journal of Mathematics*, volume 236, issue 2, 2020</a> <br>
+  [Lean4](https://github.com/gdahia/ContainersForSumsets)
+
 - P. Balister, B. Bollobás, M. Campos, S. Griffiths, E. Hurley, R. Morris, J. Sahasrabudhe, M. Tiba <br>
   [Upper bounds for multicolour Ramsey numbers](https://arxiv.org/abs/2410.17197) <br>
   *Journal of the American Mathematical Society*, volume 39, 2026 <br>
