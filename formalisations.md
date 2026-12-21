@@ -17,10 +17,20 @@ Lean4 formalisations that I have written (with LLMs) of other people's works.
   *Journal of the American Mathematical Society*, volume 39, 2026 <br>
   [Lean4](https://github.com/gdahia/MulticolourRamsey) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-11-000041&version=1)
 
+- B. Bollobás, I. Leader, M. Tiba <br>
+  [Large sumsets from small subsets](https://arxiv.org/abs/2204.07559) <br>
+  <a style="color:black" href="https://doi.org/10.1007/s11856-025-2736-z">*Israel Journal of Mathematics*, volume 268, 2025</a> <br>
+  [Lean4](https://github.com/gdahia/LargeSumsetsFromSmallSubsets)
+
 - M. Campos <br>
   [On the number of sets with a given doubling constant](https://arxiv.org/abs/1811.05793) <br>
   <a style="color:black" href="https://doi.org/10.1007/s11856-020-1986-z">*Israel Journal of Mathematics*, volume 236, issue 2, 2020</a> <br>
   [Lean4](https://github.com/gdahia/ContainersForSumsets)
+
+- X. Shao <br>
+  [On an almost all version of the Balog–Szemerédi–Gowers theorem](https://arxiv.org/abs/1811.10707) <br>
+  <a style="color:black" href="https://doi.org/10.19086/da.9095">*Discrete Analysis*, 2019:12, 2019</a> <br>
+  [Lean4](https://github.com/gdahia/AlmostAllBSG)
 
 - J. Fox, L. M. Lovász <br>
   [A tight bound for Green's arithmetic triangle removal lemma in vector spaces](https://arxiv.org/abs/1606.01230) <br>
