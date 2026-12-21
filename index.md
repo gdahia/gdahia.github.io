@@ -36,7 +36,7 @@ These interests are meant in a broad sense, and I am open to learning about and 
 - <a style="color:black" href="https://aragaolucas.github.io/">L. Aragão</a>, M. Campos, **G. Dahia**, R. Filipe, J.P. Marciano <br>
   [An exponential upper bound for induced Ramsey numbers](https://arxiv.org/abs/2509.22629) <br>
   *J. Amer. Math. Soc.*, to appear <br>
-  [Lean4](https://github.com/gdahia/InducedRamsey)
+  [Lean4](https://github.com/gdahia/InducedRamsey) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000025&version=1)
 
 - M. Campos, **G. Dahia**, J.P. Marciano <br>
   [On the independence number of sparser random Cayley graphs](https://arxiv.org/abs/2406.09361) <br>
