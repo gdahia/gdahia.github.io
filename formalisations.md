@@ -22,6 +22,11 @@ Lean4 formalisations that I have written (with LLMs) of other people's works.
   <a style="color:black" href="https://doi.org/10.1007/s11856-025-2736-z">*Israel Journal of Mathematics*, volume 268, 2025</a> <br>
   [Lean4](https://github.com/gdahia/LargeSumsetsFromSmallSubsets)
 
+- B. Bollobás, I. Leader, M. Tiba <br>
+  [Large sumsets from medium-sized subsets](https://arxiv.org/abs/2206.09366) <br>
+  Preprint, 2022 <br>
+  [Lean4](https://github.com/gdahia/LargeSumsetsFromMediumSizedSubsets)
+
 - M. Campos <br>
   [On the number of sets with a given doubling constant](https://arxiv.org/abs/1811.05793) <br>
   <a style="color:black" href="https://doi.org/10.1007/s11856-020-1986-z">*Israel Journal of Mathematics*, volume 236, issue 2, 2020</a> <br>
