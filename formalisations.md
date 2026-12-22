@@ -30,7 +30,7 @@ Lean4 formalisations that I have written (with LLMs) of other people's works.
 - M. Campos <br>
   [On the number of sets with a given doubling constant](https://arxiv.org/abs/1811.05793) <br>
   <a style="color:black" href="https://doi.org/10.1007/s11856-020-1986-z">*Israel Journal of Mathematics*, volume 236, issue 2, 2020</a> <br>
-  [Lean4](https://github.com/gdahia/ContainersForSumsets)
+  [Lean4](https://github.com/gdahia/ContainersForSumsets) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000135&version=1)
 
 - X. Shao <br>
   [On an almost all version of the Balog–Szemerédi–Gowers theorem](https://arxiv.org/abs/1811.10707) <br>
