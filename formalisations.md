@@ -35,7 +35,7 @@ Lean4 formalisations that I have written (with LLMs) of other people's works.
 - X. Shao <br>
   [On an almost all version of the Balog–Szemerédi–Gowers theorem](https://arxiv.org/abs/1811.10707) <br>
   <a style="color:black" href="https://doi.org/10.19086/da.9095">*Discrete Analysis*, 2019:12, 2019</a> <br>
-  [Lean4](https://github.com/gdahia/AlmostAllBSG)
+  [Lean4](https://github.com/gdahia/AlmostAllBSG) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000169&version=1)
 
 - J. Fox, L. M. Lovász <br>
   [A tight bound for Green's arithmetic triangle removal lemma in vector spaces](https://arxiv.org/abs/1606.01230) <br>
