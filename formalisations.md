@@ -18,14 +18,14 @@ Lean4 formalisations that I have written (with LLMs) of other people's works.
   [Lean4](https://github.com/gdahia/MulticolourRamsey) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-11-000041&version=1)
 
 - B. Bollobás, I. Leader, M. Tiba <br>
-  [Large sumsets from small subsets](https://arxiv.org/abs/2204.07559) <br>
-  <a style="color:black" href="https://doi.org/10.1007/s11856-025-2736-z">*Israel Journal of Mathematics*, volume 268, 2025</a> <br>
-  [Lean4](https://github.com/gdahia/LargeSumsetsFromSmallSubsets)
-
-- B. Bollobás, I. Leader, M. Tiba <br>
   [Large sumsets from medium-sized subsets](https://arxiv.org/abs/2206.09366) <br>
   Preprint, 2022 <br>
   [Lean4](https://github.com/gdahia/LargeSumsetsFromMediumSizedSubsets)
+
+- B. Bollobás, I. Leader, M. Tiba <br>
+  [Large sumsets from small subsets](https://arxiv.org/abs/2204.07559) <br>
+  <a style="color:black" href="https://doi.org/10.1007/s11856-025-2736-z">*Israel Journal of Mathematics*, volume 268, 2025</a> <br>
+  [Lean4](https://github.com/gdahia/LargeSumsetsFromSmallSubsets) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000164&version=1)
 
 - M. Campos <br>
   [On the number of sets with a given doubling constant](https://arxiv.org/abs/1811.05793) <br>
