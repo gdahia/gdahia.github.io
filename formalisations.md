@@ -20,7 +20,7 @@ Lean4 formalisations that I have written (with LLMs) of other people's works.
 - B. Bollobás, I. Leader, M. Tiba <br>
   [Large sumsets from medium-sized subsets](https://arxiv.org/abs/2206.09366) <br>
   Preprint, 2022 <br>
-  [Lean4](https://github.com/gdahia/LargeSumsetsFromMediumSizedSubsets)
+  [Lean4](https://github.com/gdahia/LargeSumsetsFromMediumSizedSubsets) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000334&version=1)
 
 - B. Bollobás, I. Leader, M. Tiba <br>
   [Large sumsets from small subsets](https://arxiv.org/abs/2204.07559) <br>
