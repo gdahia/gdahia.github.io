@@ -27,11 +27,12 @@ These interests are meant in a broad sense, and I am open to learning about and 
 
 - M. Campos, **G. Dahia**, J.P. Marciano <br>
   [Counting sets with given doubling via dimension](https://arxiv.org/abs/2609.05384) <br>
-  Submitted, 2026
+  Submitted, 2026 <br>
+  [Lean4](https://github.com/gdahia/CountingSetsWithGivenDoublingViaDimension)
 
 - **G. Dahia**, J.P. Marciano, <a style="color:black" href="https://souza.id/">V. Souza</a> <br>
   [Dense sets without large sumsets](https://arxiv.org/abs/2607.15269) <br>
-  Submitted, 2026
+  Submitted, 2026 <br>
   [Lean4](https://github.com/gdahia/DenseSetsWithoutLargeSumsets) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000216&version=1)
 
 - <a style="color:black" href="https://aragaolucas.github.io/">L. Aragão</a>, M. Campos, **G. Dahia**, R. Filipe, J.P. Marciano <br>
