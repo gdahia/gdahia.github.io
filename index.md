@@ -32,7 +32,7 @@ These interests are meant in a broad sense, and I am open to learning about and 
 - **G. Dahia**, J.P. Marciano, <a style="color:black" href="https://souza.id/">V. Souza</a> <br>
   [Dense sets without large sumsets](https://arxiv.org/abs/2607.15269) <br>
   Submitted, 2026
-  [Lean4](https://github.com/gdahia/DenseSetsWithoutLargeSumsets)
+  [Lean4](https://github.com/gdahia/DenseSetsWithoutLargeSumsets) · [Palomar](https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000216&version=1)
 
 - <a style="color:black" href="https://aragaolucas.github.io/">L. Aragão</a>, M. Campos, **G. Dahia**, R. Filipe, J.P. Marciano <br>
   [An exponential upper bound for induced Ramsey numbers](https://arxiv.org/abs/2509.22629) <br>
